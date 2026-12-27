@@ -1,0 +1,31 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "OneJump.dim_one_to_six",
+    "OneJump.determinant_negative_of_qform",
+    "OneJump.phiPos_lower",
+    "OneJump.phiNeg_lower",
+    "OneJump.term_majorant",
+    "OneJump.L_tail",
+    "OneJump.omitted_nonneg",
+    "OneJump.omitted_minus3",
+    "OneJump.omitted_minus1",
+    "OneJump.omitted_plus1",
+    "OneJump.normalized_actual_tail_bound",
+    "OneJump.lc_neg",
+    "OneJump.clearedHom_negative",
+    "OneJump.exponents_check",
+    "OneJump.reconstruction_matches_ledger",
+    "OneJump.reconstructed_eval",
+    "OneJump.fullQ_tail",
+    "OneJump.cleared_denominator_positive",
+    "OneJump.large_d_scalar_negative",
+    "OneJump.rebuilt_eval_negative"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

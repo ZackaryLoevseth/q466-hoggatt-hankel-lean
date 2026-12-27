@@ -1,0 +1,213 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Exact normalized tail and Hankel determinant certificates for Hoggatt transforms",
+    "description": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion. The normalized factorial identity, rational-to-homogeneous clearing correspondence, positive leading-block and determinant congruence remain outside this formalization; the full all-dimension determinant theorem is not asserted.",
+    "authors": [
+      "Zackary Loevseth"
+    ],
+    "responsible_maintainers": [
+      "Zackary Loevseth"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05A10",
+      "15B48"
+    ]
+  },
+  "sources": [
+    {
+      "title": "One-jump counterexamples to third-order Hankel positivity for double Hoggatt transformations",
+      "authors": [
+        "Zackary Loevseth"
+      ],
+      "type": "other",
+      "location": "Companion manuscript, private draft dated December 2026; not yet assigned a public identifier.",
+      "relationship": "formalizes",
+      "note": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion. The normalized factorial identity, rational-to-homogeneous clearing correspondence, positive leading-block and determinant congruence remain outside this formalization; the full all-dimension determinant theorem is not asserted."
+    }
+  ],
+  "status": {
+    "scope": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion. The normalized factorial identity, rational-to-homogeneous clearing correspondence, positive leading-block and determinant congruence remain outside this formalization; the full all-dimension determinant theorem is not asserted.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "GPT (OpenAI)"
+        ],
+        "framework": "Codex",
+        "tool_setup": "Independent research lanes authored and ported Lean source, checked statement scope, and ran pinned Lean compilation and axiom checks."
+      }
+    ],
+    "notes": "Zackary Loevseth designed the orchestration and verification workflow."
+  },
+  "fidelity": {
+    "divergences": "The normalized factorial identity, rational-to-homogeneous clearing correspondence, positive leading-block and determinant congruence remain outside this formalization; the full all-dimension determinant theorem is not asserted. Exact hypotheses appear in Challenge and Solution."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewers": [
+      "GPT (OpenAI)"
+    ],
+    "notes": "Independent scoped correspondence review of base statements and direct pinned Lean compiler/axiom checks. Official Palomar comparator and registry review have not occurred."
+  },
+  "alignment": {
+    "statements": [
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.dim_one_to_six",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.determinant_negative_of_qform",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.phiPos_lower",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.phiNeg_lower",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.term_majorant",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.L_tail",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.omitted_nonneg",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.omitted_minus3",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.omitted_minus1",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.omitted_plus1",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.normalized_actual_tail_bound",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.lc_neg",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.clearedHom_negative",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.exponents_check",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.reconstruction_matches_ledger",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.reconstructed_eval",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.fullQ_tail",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.cleared_denominator_positive",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.large_d_scalar_negative",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Exact finite branch for dimensions 1 through 6, conditional determinant reduction, actual normalized tail bound, exact reconstruction and sign of 287 cleared coefficients, and conditional large-d scalar conclusion.",
+        "lean": "OneJump.rebuilt_eval_negative",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      }
+    ]
+  },
+  "acknowledgements": "Lean 4 and Mathlib."
+}
